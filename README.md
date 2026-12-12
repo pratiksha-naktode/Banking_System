@@ -689,15 +689,8 @@ The project provided hands-on experience with:
 
 ---
 
-# 👨‍💻 Author
-
-**Ankit Sirsatia**
-
-GitHub:
-https://github.com/AnkitSirsatia
-
----
-
+# Author
+  Pratiksha Naktode
 # 📄 License
 
 This project was created for **educational and learning purposes**.
